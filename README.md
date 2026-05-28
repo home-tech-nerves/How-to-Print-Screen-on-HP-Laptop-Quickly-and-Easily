@@ -1,0 +1,1 @@
+# How-to-Print-Screen-on-HP-Laptop-Quickly-and-Easily
